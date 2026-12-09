@@ -48,7 +48,11 @@ def show_average():
 
 def main():
     while True:
+<<<<<<< HEAD
+        print("\n===== PERSONAL BUDGET MANAGER =====")
+=======
         print("\n===== SMART EXPENSE TRACKER =====")
+>>>>>>> upstream/main
         print("1. Ajouter une depense")
         print("2. Afficher les depenses")
         print("3. Afficher le total")
